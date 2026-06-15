@@ -1,0 +1,251 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "SGIP Admin",
+      "email": "admin@sgip.com",
+      "passwordHash": "$2a$10$64GZ3pE28L7iOnb9a89j7.kGg9fCOx08M.iH4pAOm7681fI.64aCq",
+      "role": "Admin",
+      "isEmailVerified": true,
+      "status": "active"
+    },
+    {
+      "id": "mentor-1",
+      "name": "Dr. Alice Morgan",
+      "email": "mentor@sgip.com",
+      "passwordHash": "$2a$10$WqZ7dJ4jK5fIeH2oO4o.6u7Wz7e7yMqyF8fIeP8xP6rQ3f3uE2gM2",
+      "role": "Mentor",
+      "isEmailVerified": true,
+      "status": "active"
+    },
+    {
+      "id": "student-1",
+      "name": "John Doe",
+      "email": "student@sgip.com",
+      "passwordHash": "$2a$10$G0x/N2.tH7pE4y5uR7gD.Ou1R87dY6fT4m6/K9g1fIeP8gQ6fIeP2",
+      "role": "Student",
+      "isEmailVerified": true,
+      "status": "active"
+    },
+    {
+      "id": "placement-1",
+      "name": "Prof. Robert Smith",
+      "email": "placement@sgip.com",
+      "passwordHash": "$2a$10$I6fZ7dH8iKpIeJ2oO5o.4u8Wz8e8yNqyF9fIeQ9xQ7rR4f4uF3hN3",
+      "role": "Placement Officer",
+      "isEmailVerified": true,
+      "status": "active"
+    },
+    {
+      "id": "user-68ca454a-3ccd-47c1-96a4-62d07ab77918",
+      "name": "sneha",
+      "email": "goyalsneha405@gmail.com",
+      "passwordHash": "$2b$10$3pWZciu92bQnDKA3KYnLeOu1UbjhNoAQlHxgiLgTywRA5NNvOlsZS",
+      "role": "Student",
+      "isEmailVerified": true,
+      "status": "active"
+    }
+  ],
+  "studentProfiles": [
+    {
+      "id": "profile-1",
+      "userId": "student-1",
+      "enrollmentId": "ENR2026001",
+      "department": "Computer Science & Engineering",
+      "semester": "6th",
+      "skills": [
+        {
+          "name": "React",
+          "proficiency": "Intermediate"
+        },
+        {
+          "name": "TypeScript",
+          "proficiency": "Beginner"
+        }
+      ],
+      "bio": "Aspiring Full Stack Developer looking to master web technologies and score an amazing internship.",
+      "status": "approved"
+    },
+    {
+      "id": "profile-2125eb1d-bf0c-422f-8000-91312a7eaf4e",
+      "userId": "user-68ca454a-3ccd-47c1-96a4-62d07ab77918",
+      "enrollmentId": "ENR-973287",
+      "department": "General Engineering",
+      "semester": "1st",
+      "skills": [],
+      "bio": "",
+      "status": "draft"
+    }
+  ],
+  "skillEvidences": [
+    {
+      "id": "evidence-1",
+      "userId": "student-1",
+      "skillName": "React",
+      "proficiencyLevel": "Intermediate",
+      "evidenceType": "Project",
+      "description": "Developed a personal portfolio and a weather dashboard utilizing React hooks and state management.",
+      "fileUrl": "data:application/pdf;base64,JVBERi0xLjQKICAgIDEgMCBvYmoKICAgIDw8IC9UeXBlIC9DYXRhbG9nCiAgICAgICAvUGFnZXMgMiAwIFI... (Sample React Project Evidence File)",
+      "fileName": "react_weather_dashboard.pdf",
+      "verificationStatus": "verified",
+      "verifiedBy": "mentor-1",
+      "verifiedAt": "2026-06-14T10:00:00Z",
+      "comment": "Excellent work on the React hooks implementation! Solid project evidence."
+    },
+    {
+      "id": "evidence-2",
+      "userId": "student-1",
+      "skillName": "TypeScript",
+      "proficiencyLevel": "Beginner",
+      "evidenceType": "Certificate",
+      "description": "Completed freeCodeCamp TypeScript Fundamentals course.",
+      "fileUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "fileName": "typescript_certificate.png",
+      "verificationStatus": "pending"
+    }
+  ],
+  "careerRoles": [
+    {
+      "id": "role-1",
+      "title": "Frontend React Developer",
+      "department": "Computer Science & Engineering",
+      "requiredSkills": [
+        {
+          "skillName": "React",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "TypeScript",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "CSS & Tailwind",
+          "minLevel": "Intermediate"
+        }
+      ],
+      "description": "Build interactive, highly descriptive, and fully optimized user interfaces in React and TS."
+    },
+    {
+      "id": "role-2",
+      "title": "Fullstack Node Developer",
+      "department": "Computer Science & Engineering",
+      "requiredSkills": [
+        {
+          "skillName": "React",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "NodeJS & Express",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "MongoDB",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "TypeScript",
+          "minLevel": "Beginner"
+        }
+      ],
+      "description": "Build robust backends and integrate with responsive client interfaces."
+    },
+    {
+      "id": "role-3",
+      "title": "Data Analyst",
+      "department": "Information Technology",
+      "requiredSkills": [
+        {
+          "skillName": "Python",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "SQL Database",
+          "minLevel": "Intermediate"
+        },
+        {
+          "skillName": "Data Visualization",
+          "minLevel": "Intermediate"
+        }
+      ],
+      "description": "Gather, analyze, process, and present rich, interactive datasets using modern visual tools."
+    }
+  ],
+  "gapAnalyses": [],
+  "roadmaps": [],
+  "auditLogs": [
+    {
+      "id": "log-cf96161c-cbd8-412a-9515-05f174974075",
+      "userId": "user-68ca454a-3ccd-47c1-96a4-62d07ab77918",
+      "userName": "sneha",
+      "userEmail": "goyalsneha405@gmail.com",
+      "action": "UPDATE_PROFILE",
+      "entityType": "StudentProfile",
+      "entityId": "profile-2125eb1d-bf0c-422f-8000-91312a7eaf4e",
+      "changes": "Updated student profile draft credentials",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "timestamp": "2026-06-15T14:14:59.891Z"
+    },
+    {
+      "id": "log-09be664b-c894-4de4-9c43-de1378a55cbd",
+      "userId": "user-68ca454a-3ccd-47c1-96a4-62d07ab77918",
+      "userName": "sneha",
+      "userEmail": "goyalsneha405@gmail.com",
+      "action": "LOGIN_SUCCESS",
+      "entityType": "User",
+      "entityId": "user-68ca454a-3ccd-47c1-96a4-62d07ab77918",
+      "changes": "User successfully verified OTP and logged in.",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "timestamp": "2026-06-15T13:57:16.255Z"
+    },
+    {
+      "id": "log-1",
+      "userId": "admin-1",
+      "userName": "SGIP Admin",
+      "userEmail": "admin@sgip.com",
+      "action": "SYSTEM_INITIALIZED",
+      "entityType": "System",
+      "entityId": "system",
+      "changes": "Database bootstrapped with initial users and roles.",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Server Init",
+      "timestamp": "2026-06-15T00:00:00Z"
+    }
+  ],
+  "configs": [
+    {
+      "id": "cfg-1",
+      "key": "SKILL_MATCH_WEIGHT",
+      "value": "70"
+    },
+    {
+      "id": "cfg-2",
+      "key": "LEVEL_MATCH_WEIGHT",
+      "value": "30"
+    }
+  ],
+  "aiRequestLogs": [
+    {
+      "id": "ai-249a677f-f963-47b7-80a9-6cae1832b710",
+      "modelName": "gemini-3.5-flash",
+      "timestamp": "2026-06-15T13:57:49.858Z",
+      "confidence": 0.45,
+      "wasFallbackUsed": true
+    },
+    {
+      "id": "ai-73a1a131-4dbf-479b-b341-653952596956",
+      "modelName": "gemini-3.5-flash",
+      "timestamp": "2026-06-15T14:13:53.197Z",
+      "confidence": 0.45,
+      "wasFallbackUsed": true
+    },
+    {
+      "id": "ai-0d7fa35c-0990-4cf4-bfd5-6898057bc6b4",
+      "modelName": "gemini-3.5-flash",
+      "timestamp": "2026-06-15T14:14:24.531Z",
+      "confidence": 0.45,
+      "wasFallbackUsed": true
+    }
+  ]
+}

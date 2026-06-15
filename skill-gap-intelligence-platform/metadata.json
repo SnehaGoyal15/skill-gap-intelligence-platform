@@ -1,0 +1,6 @@
+{
+  "name": "Skill Gap Intelligence Platform",
+  "description": "Compare skills against career roles, calculate matched and missing skills with deterministic scoring, verify skill evidence, generate roadmaps, and extract skills from resumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

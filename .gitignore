@@ -1,0 +1,22 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+node_modules/
+
+# Environment files
+backend/.env
+frontend/.env
+.env
+
+# Build outputs
+backend/dist/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs and OS files
+*.log
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

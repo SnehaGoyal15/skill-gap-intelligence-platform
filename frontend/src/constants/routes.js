@@ -1,0 +1,17 @@
+export const ROUTES = {
+  HOME: '/',
+  LOGIN: '/login',
+  VERIFY_LOGIN_OTP: '/verify-login-otp',
+  VERIFY_REGISTER_OTP: '/verify-register-otp',
+  REGISTER: '/register',
+  DASHBOARD: '/dashboard',
+  PROFILE: '/profile',
+  SKILLS: '/skills',
+  AI_RESUME: '/ai-resume',
+  ROLES: '/roles',
+  GAP_ANALYSIS: '/gap-analysis',
+  ROADMAP: '/roadmap',
+  NOTIFICATIONS: '/notifications',
+  ADMIN: '/admin',
+  MENTOR: '/mentor/review',
+}
